@@ -9,9 +9,9 @@ type = "effort"
 values = ["high", "max"]
 
 [cost]
-input = 0.71
-output = 2.35
-cache_read = 0.12
+input = 0.4886
+output = 1.9195
+cache_read = 0.1361
 cache_write = 0
 
 [limit]
